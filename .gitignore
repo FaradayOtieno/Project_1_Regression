@@ -16,3 +16,12 @@ __pycache__/
 
 # Editor settings
 .vscode/
+
+# MLflow
+mlflow.db
+mlruns/
+mlartifacts/
+artifacts/
+
+# Generated monitoring reports
+*_report.html
